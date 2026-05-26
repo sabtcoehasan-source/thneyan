@@ -1,0 +1,10 @@
+# اختياري: نشر تلقائي من GitHub على Render (Blueprint)
+# https://render.com/docs/blueprint-spec
+services:
+  - type: web
+    name: althunayan-store
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /

@@ -1,0 +1,11 @@
+.git
+.github
+.cursor
+vendor/
+*.md
+.env
+.env.*
+terminals
+agent-transcripts
+**/.DS_Store
+**/Thumbs.db
